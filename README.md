@@ -1,0 +1,2 @@
+# exercicio_programa_que_ao_inserir_n-mero_qualquer_alura
+Crie um programa que receba um número e gere uma lista com todos os números primos entre 1 e o valor informado. Para isso, utilize dois laços de repetição: um para percorrer os números e outro para verificar se cada número é divisível por valores menores que ele. Se não houver outros divisores além de 1 e dele mesmo, será considerado primo.
